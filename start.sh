@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-# Download Java (no root required)
-curl -L -o jdk.tar.gz https://download.oracle.com/java/17/latest/jdk-17_linux-x64_bin.tar.gz
+# Download OpenJDK (no login required)
+curl -L -o jdk.tar.gz https://github.com/adoptium/temurin17-binaries/releases/latest/download/OpenJDK17U-jdk_x64_linux_hotspot.tar.gz
 
 # Extract Java
 tar -xzf jdk.tar.gz
@@ -10,7 +10,7 @@ tar -xzf jdk.tar.gz
 export JAVA_HOME=$(pwd)/jdk-17*
 export PATH=$JAVA_HOME/bin:$PATH
 
-# Check Java version (debug)
+# Check Java
 java -version
 
 # Download Metabase
